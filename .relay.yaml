@@ -15,9 +15,9 @@ git:
   autoPush:
     branches: ["main", "release"]
     originList:
-      - "iad1.relaygateway.net"
-      - "ord1.relaygateway.net"
-      - "hkg1.relaygateway.net"
+      - "pub1.relaygateway.net"
+      - "mesh1.relaygateway.net"
+      - "mesh2.relaygateway.net"
     debounceSeconds: 2
   branchRules:
     default:
